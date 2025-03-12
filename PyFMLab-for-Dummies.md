@@ -29,11 +29,11 @@ This is a Jupyter notebook demonstrates how to perform a Hertz fit using the pyf
 
     - Select a force curve by its index, preprocess it, and shift the height signal if necessary (for .jpk force maps).  
 
-6. **Run Hertz Fit: **
+6. **Run Hertz Fit:**
 
     - Perform the Hertz fit using the predefined routine called doHertzFit from the pyfmrheo package (Detailed explanation of each parameter in section doHertzFit **Routine**).  
 
-7. **Extract Fit Parameters: **
+7. **Extract Fit Parameters:**
 
     - Retrieve parameters from the fit result for further processing.  
 
