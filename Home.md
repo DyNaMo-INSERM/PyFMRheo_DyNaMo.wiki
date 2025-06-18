@@ -8,24 +8,24 @@
 
 This is a Jupyter notebook demonstrates how to perform a Hertz fit using the pyfmrheo package, which can be found at the following [link](https://github.com/DyNaMo-INSERM/PyFMRheo_DyNaMo/blob/main/examples/HertzFitExample.ipynb). Below is a step-by-step explanation of the notebook's workflow and a detailed description of the parameters used in the **param_hertz** and the doHertzFit routine.
 
-1. **Import Libraries:  
+1. **Import Libraries:**  
     
     - Import necessary modules from [PyFMreader](https://github.com/DyNaMo-INSERM/PyFMReader_DyNaMo) , [pyfmrheo.routines.TingFit](https://github.com/DyNaMo-INSERM/PyFMRheo_DyNaMo/blob/main/src/pyfmrheo/models/hertz.py) and matplotlib.pyplot.  
 
 
-2. **Load File: **
+2. **Load File:**
     
     - Load a supported AFM file using loadfile(file_path) from the pyfmreader package.  
 
-3. **Retrieve File Metadata: **
+3. **Retrieve File Metadata:**
 
     - Extract the **deflection sensitivity, spring constant, and height channel** stored metadata in the loaded AFM file (UFF object).  
 
-4. **Define Parameters for Hertz Fit: **
+4. **Define Parameters for Hertz Fit:**
 
     - Create a dictionary called param_hertz containing parameters required for performing the Hertz fit. (Detailed explanation of each parameter in section **param_hertz** explanation:)  
 
-5. **Select and Preprocess Curve: **
+5. **Select and Preprocess Curve:**
 
     - Select a force curve by its index, preprocess it, and shift the height signal if necessary (for .jpk force maps).  
 
@@ -124,13 +124,13 @@ Below is a step-by-step explanation of the notebook's workflow and a detailed de
 1. **Import Libraries**:  
     - Import necessary libraries: [PyFMreader](https://github.com/DyNaMo-INSERM/PyFMReader_DyNaMo) , [pyfmrheo.routines.TingFit](https://github.com/DyNaMo-INSERM/PyFMRheo_DyNaMo/blob/main/src/pyfmrheo/models/ting.py), matplotlib.pyplot, and numpy.  
 
-2. **Load File: **
+2. **Load File:**
     - Load a supported AFM file using loadfile(file_path) from the pyfmreader package.  
 
-3. **Retrieve File Metadata:  **
+3. **Retrieve File Metadata: **
     - Extract the **deflection sensitivity, spring constant, and height channel** stored metadata in the loaded AFM file (UFF object).  
 
-4. **Define Parameters for Ting Fit: **
+4. **Define Parameters for Ting Fit:**
     - Create a dictionary called param_ting containing parameters required for performing the Hertz fit. (Detailed explanation of each parameter in section param_ting explanation :)  
 
 5. **Select and Preprocess Curve**:  
